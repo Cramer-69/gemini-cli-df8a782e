@@ -126,6 +126,7 @@
     "yargs": "^17.7.2"
   },
   "dependencies": {
+    "chrome-devtools-mcp": "^0.17.1",
     "ink": "npm:@jrichman/ink@6.4.10",
     "latest-version": "^9.0.0",
     "proper-lockfile": "^4.1.2",
